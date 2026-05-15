@@ -24,7 +24,7 @@ const mitali = {
 - Working on **cutting-edge full stack projects**
 - Learning **AI & Advanced Web Technologies**
 - Ask me about **System Design & Full Stack Dev**
-- Reach me: **[your.email@example.com](mitaligaware@gmail.com@example.com)**
+- Reach me: **[mitaligaware@gmail.com](mitaligaware@gmail.com@example.com)**
 
 ---
 
